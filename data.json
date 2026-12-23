@@ -1,0 +1,11 @@
+{
+  "backgroundVideo": "background.mp4",
+  "songs": [
+    { "file": "song1.mp3", "title": "L'amour Toujours",  "artist": "Gigi D'Agostino" },
+    { "file": "song2.mp3", "title": "Im So Lucky Lucky", "artist": "Lucky Twice" },
+    { "file": "song3.mp3", "title": "21",    "artist": "Millionaires" },
+    { "file": "song4.mp3", "title": "Sophie",     "artist": "ear pwr" },
+    { "file": "song5.mp3", "title": "I just threw out the love of my dreams",     "artist": "weezer" },
+    
+  ]
+}
